@@ -1,0 +1,7 @@
+{
+  "name": " VKM Associates Shop Manager",
+  "description": "A comprehensive business management and customer catalog app for VKM ASSOCIATES, specializing in stationery, books, printing, and office furniture.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
